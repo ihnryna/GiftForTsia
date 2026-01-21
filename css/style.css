@@ -16,15 +16,14 @@ body{
 }
 
 .title {
-  font-family: 'Pacifico', cursive; /* красивий рукописний шрифт */
-  font-size: 4rem;                  /* великий заголовок */
+  font-family: 'Pacifico', cursive;
+  font-size: 4rem;
   text-align: center;
-  color: #b9530a;                    /* яскравий червоний */
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.2); /* легка тінь для глибини */
-  animation: pop 1s ease-out forwards; /* легкий ефект появи */
+  color: #b9530a;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  animation: pop 1s ease-out forwards;
 }
 
-/* Легка анімація появи */
 @keyframes pop {
   0% {
     transform: scale(0.5);
@@ -65,7 +64,6 @@ dotlottie-wc {
   pointer-events: none;
 }
 
-/* ключові кадри */
 @keyframes zoomFade {
   0% {
     transform: scale(0.6);
@@ -76,6 +74,18 @@ dotlottie-wc {
     opacity: 1;
   }
 }
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 2rem;
+    margin-top: 50px;
+  }
+
+  dotlottie-wc {
+    height: 100vh;
+  }
+}
+
 
 html {
   color: #222;
